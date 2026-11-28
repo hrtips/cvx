@@ -85,7 +85,7 @@
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@react-pdf/renderer": "^4.9.2",
     "ajv": "^8.20.0",
-    "fontkit": "^2.0.4",
+    "fontkit": "^3.0.0",
     "js-yaml": "^4.3.0",
     "react": "^19.2.8"
   }
